@@ -17,6 +17,8 @@ export interface School {
   aliases: string[];
   initials: string[];
   featured: boolean;
+  uniformImage?: string;
+  imageFit?: "cover" | "contain";
   board?: string;
   gender: "Co-ed" | "Boys" | "Girls";
   level: "Primary" | "Secondary" | "Higher Secondary" | "K-12";
@@ -126,6 +128,8 @@ interface RawSchoolData {
   aliases: string[];
   featured?: boolean;
   featuredOrder?: number;
+  uniformImage?: string;
+  imageFit?: "cover" | "contain";
   gender?: "Co-ed" | "Boys" | "Girls";
   level?: "Primary" | "Secondary" | "Higher Secondary" | "K-12";
 }
@@ -136,6 +140,9 @@ const RAW_SCHOOLS: RawSchoolData[] = [
     name: "Kendriya Vidyalaya (APD Jn)",
     catchment: "Alipurduar Town",
     aliases: ["KV", "K.V.", "KV APD", "KVS", "Kendriya Vidyalaya", "Kendriya Vidyalaya APD Jn", "Kendriya Vidayala", "Central School", "KV Alipurduar"],
+    featured: true,
+    featuredOrder: 7,
+    uniformImage: "/images/uniforms/kendriya-vidyalaya.jpg",
     level: "K-12",
   },
   {
@@ -179,12 +186,18 @@ const RAW_SCHOOLS: RawSchoolData[] = [
     name: "Railway High School",
     catchment: "Alipurduar Town",
     aliases: ["RHS", "Railway School", "Railway High", "Alipurduar Railway High School", "Railway School APD"],
+    featured: true,
+    featuredOrder: 8,
+    uniformImage: "/images/uniforms/railway-high.jpg",
     level: "Higher Secondary",
   },
   {
     name: "Sacred Heart Public School",
     catchment: "Alipurduar Town",
     aliases: ["SHPS", "Sacred Heart", "Sacred Heart School"],
+    featured: true,
+    featuredOrder: 1,
+    uniformImage: "/images/uniforms/sacred-heart.jpg",
     level: "Higher Secondary",
   },
   {
@@ -286,7 +299,8 @@ const RAW_SCHOOLS: RawSchoolData[] = [
     catchment: "Samuktala",
     aliases: ["SSMS", "Stepping Stone", "Stepping Stone Model", "Stepping Stone Model School (Mahakal Dham)", "Mahakal Dham"],
     featured: true,
-    featuredOrder: 1,
+    featuredOrder: 3,
+    uniformImage: "/images/uniforms/stepping-stone.jpg",
     level: "Secondary",
   },
 
@@ -428,7 +442,9 @@ const RAW_SCHOOLS: RawSchoolData[] = [
     catchment: "Tapsikhata",
     aliases: ["Little Flowers", "Little Flowers School", "LFS", "Little Flowers Tapsikhata"],
     featured: true,
-    featuredOrder: 2,
+    featuredOrder: 9,
+    uniformImage: "/images/uniforms/little-flowers.jpg",
+    imageFit: "contain",
     level: "Primary",
   },
   {
@@ -441,6 +457,9 @@ const RAW_SCHOOLS: RawSchoolData[] = [
     name: "Techno India Tapsikhata",
     catchment: "Tapsikhata",
     aliases: ["TIT", "Techno", "Techno India", "Techno Tapsikhata", "Techno India Group"],
+    featured: true,
+    featuredOrder: 4,
+    uniformImage: "/images/uniforms/techno-india.jpg",
     level: "Secondary",
   },
   {
@@ -545,6 +564,9 @@ const RAW_SCHOOLS: RawSchoolData[] = [
     name: "Binapani Sishuniketan (Newtown)",
     catchment: "Additional Dooars",
     aliases: ["Binapani", "Binapani Sishuniketan", "BPSN", "Binapani School", "Newtown"],
+    featured: true,
+    featuredOrder: 2,
+    uniformImage: "/images/uniforms/binapani.jpg",
     level: "Primary",
   },
   {
@@ -908,13 +930,31 @@ const RAW_SCHOOLS: RawSchoolData[] = [
     level: "Secondary",
   },
 
-  // 9. Standard Institutional Partners (Colleges, Healthcare & Hospitality)
+  // Featured Multi-Branch Group Cards (all branch-specific records remain searchable above)
+  {
+    name: "Anandamarg",
+    catchment: "Alipurduar & Dooars",
+    aliases: ["AM", "Ananda Marg", "Ananda Marga", "Anandamarg School"],
+    featured: true,
+    featuredOrder: 5,
+    uniformImage: "/images/uniforms/anandamarg.jpg",
+    level: "Primary",
+  },
+  {
+    name: "Sarada Sishutirtha",
+    catchment: "Alipurduar & Dooars",
+    aliases: ["SST", "Sharada Sishutirtha", "Sharda Sishu Tirtha", "Sarada Sishu Tirtha"],
+    featured: true,
+    featuredOrder: 6,
+    uniformImage: "/images/uniforms/sarada-sishutirtha.jpg",
+    level: "Primary",
+  },
+
+  // 9. Standard Institutional Partners (Colleges, Healthcare & Hospitality — search-only)
   {
     name: "Mahila College",
     catchment: "Alipurduar Town",
     aliases: ["Alipurduar Mahila College", "Mahila Mahavidyalaya", "Mahila", "Women's College"],
-    featured: true,
-    featuredOrder: 3,
     gender: "Girls",
     level: "Higher Secondary",
   },
@@ -922,40 +962,30 @@ const RAW_SCHOOLS: RawSchoolData[] = [
     name: "Polytechnic College",
     catchment: "Alipurduar Town",
     aliases: ["Alipurduar Polytechnic", "Government Polytechnic", "Polytechnic"],
-    featured: true,
-    featuredOrder: 4,
     level: "Higher Secondary",
   },
   {
     name: "JD Health Care",
     catchment: "Alipurduar Town",
     aliases: ["JDHC", "JD Healthcare", "Jd health care", "JD Hospital", "Health Care"],
-    featured: true,
-    featuredOrder: 5,
     level: "K-12",
   },
   {
     name: "New Shree Krishna",
     catchment: "Alipurduar Town",
     aliases: ["Shree Krishna", "New Sri Krishna", "NSK"],
-    featured: true,
-    featuredOrder: 6,
     level: "K-12",
   },
   {
     name: "Hotel Banga Bhumi",
     catchment: "Alipurduar Town",
     aliases: ["Banga Bhumi", "Bangabhumi Hotel", "Hotel Bangabhumi"],
-    featured: true,
-    featuredOrder: 7,
     level: "K-12",
   },
   {
     name: "Hotel Ratneshwar",
     catchment: "Alipurduar Town",
     aliases: ["Ratneshwar", "Ratneshwar Hotel"],
-    featured: true,
-    featuredOrder: 8,
     level: "K-12",
   },
 ];
@@ -1007,6 +1037,8 @@ export const ALL_SCHOOLS: School[] = RAW_SCHOOLS.map((raw, idx) => {
     aliases: raw.aliases,
     initials: getSchoolInitials(raw.name),
     featured: Boolean(raw.featured),
+    uniformImage: raw.uniformImage,
+    imageFit: raw.imageFit,
     gender: raw.gender || "Co-ed",
     level: raw.level || "Secondary",
     uniforms: defaultUniformItems(raw.name),

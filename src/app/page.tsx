@@ -124,7 +124,7 @@ export default function HomePage() {
               Find Your School or Institution Uniform
             </h2>
             <p className="text-sm sm:text-base text-charcoal font-sans">
-              Browse our featured partners below, or search our Alipurduar &amp; Dooars record by institution name.
+              Browse our 9 featured school partners below, or search across 125+ Alipurduar &amp; Dooars institutions by name or initials.
             </p>
           </div>
 

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useMemo } from "react";
+import Image from "next/image";
 import { Search, X, School as SchoolIcon, ShieldCheck, MessageSquare } from "lucide-react";
 import { searchSchools } from "@/config/schools";
 import { buildWhatsAppLink, inquiryMessages } from "@/config/seo";
@@ -58,7 +59,7 @@ export default function SchoolSearch({ limit }: SchoolSearchProps) {
           ) : (
             <>
               Showing <span className="font-bold text-navy">{filteredSchools.length}</span>{" "}
-              featured institutions · Search above to look up more schools in our record
+              featured institutions · <strong className="text-navy">125+ partner schools</strong> — search above to look up your school
             </>
           )}
         </p>
@@ -85,60 +86,74 @@ export default function SchoolSearch({ limit }: SchoolSearchProps) {
             return (
               <div
                 key={school.id}
-                className="bg-white rounded-3xl border-[1.5px] border-navy/18 p-6 sm:p-7 flex flex-col justify-between shadow-[0_2px_8px_rgba(10,25,47,0.04)] hover:border-gold hover:shadow-[0_8px_24px_rgba(10,25,47,0.08)] hover:-translate-y-0.5 transition-all duration-300 group"
+                className="bg-white rounded-3xl border-[1.5px] border-navy/18 overflow-hidden flex flex-col justify-between shadow-[0_2px_8px_rgba(10,25,47,0.04)] hover:border-gold hover:shadow-[0_8px_24px_rgba(10,25,47,0.08)] hover:-translate-y-0.5 transition-all duration-300 group"
               >
-                <div>
-                  {/* Top Badges */}
-                  <div className="flex items-center justify-between gap-2 mb-3">
-                    <span className="text-[11px] font-poppins font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#F2EEE7] text-navy border border-navy/12">
-                      {school.catchment}
-                    </span>
-                    <span className="inline-flex items-center gap-1 text-[11px] font-poppins font-semibold text-emerald-800 bg-emerald-50 border border-emerald-200/80 px-2.5 py-0.5 rounded">
-                      <ShieldCheck className="w-3 h-3 text-emerald-700" />
-                      <span>Always In Stock</span>
-                    </span>
+                {school.uniformImage && (
+                  <div className={`relative w-full aspect-square border-b border-navy/10 overflow-hidden ${school.imageFit === "contain" ? "bg-white p-2" : "bg-[#F4F4F4]"}`}>
+                    <Image
+                      src={school.uniformImage}
+                      alt={`${school.name} official uniform`}
+                      fill
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      className={`${school.imageFit === "contain" ? "object-contain p-1.5" : "object-cover"} transition-transform duration-500 group-hover:scale-[1.03]`}
+                    />
+                  </div>
+                )}
+
+                <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+                  <div>
+                    {/* Top Badges */}
+                    <div className="flex items-center justify-between gap-2 mb-3">
+                      <span className="text-[11px] font-poppins font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#F2EEE7] text-navy border border-navy/12">
+                        {school.catchment}
+                      </span>
+                      <span className="inline-flex items-center gap-1 text-[11px] font-poppins font-semibold text-emerald-800 bg-emerald-50 border border-emerald-200/80 px-2.5 py-0.5 rounded flex-shrink-0">
+                        <ShieldCheck className="w-3 h-3 text-emerald-700" />
+                        <span>Always In Stock</span>
+                      </span>
+                    </div>
+
+                    {/* Institution Name (Plain Heading — Non-Clickable) */}
+                    <h3 className="font-serif text-lg sm:text-xl font-bold text-navy leading-snug mb-2.5">
+                      {school.name}
+                    </h3>
+
+                    {/* Initials / Acronym Tags */}
+                    {school.aliases.length > 0 && (
+                      <div className="flex flex-wrap gap-1.5 mb-4">
+                        {school.aliases.slice(0, 3).map((alias) => (
+                          <span
+                            key={alias}
+                            className="text-[11px] font-mono font-medium px-2 py-0.5 rounded bg-[#F2EEE7] text-navy border border-navy/10"
+                          >
+                            {alias}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+
+                    <p className="text-xs text-charcoal font-sans leading-relaxed mb-5">
+                      Official institutional uniform supply and made-to-measure tailoring handled directly at our Marwari Patty store.
+                    </p>
                   </div>
 
-                  {/* Institution Name (Plain Heading — Non-Clickable) */}
-                  <h3 className="font-serif text-lg sm:text-xl font-bold text-navy leading-snug mb-2.5">
-                    {school.name}
-                  </h3>
+                  {/* Card Bottom Action Row */}
+                  <div className="pt-4 border-t border-navy/10 flex items-center justify-between gap-2 mt-auto">
+                    <span className="text-xs font-poppins font-medium text-navy/70">
+                      Marwari Patty Store
+                    </span>
 
-                  {/* Initials / Acronym Tags */}
-                  {school.aliases.length > 0 && (
-                    <div className="flex flex-wrap gap-1.5 mb-4">
-                      {school.aliases.slice(0, 3).map((alias) => (
-                        <span
-                          key={alias}
-                          className="text-[11px] font-mono font-medium px-2 py-0.5 rounded bg-[#F2EEE7] text-navy border border-navy/10"
-                        >
-                          {alias}
-                        </span>
-                      ))}
-                    </div>
-                  )}
-
-                  <p className="text-xs text-charcoal font-sans leading-relaxed mb-5">
-                    Official institutional uniform supply and made-to-measure tailoring handled directly at our Marwari Patty store.
-                  </p>
-                </div>
-
-                {/* Card Bottom Action Row */}
-                <div className="pt-4 border-t border-navy/10 flex items-center justify-between gap-2 mt-auto">
-                  <span className="text-xs font-poppins font-medium text-navy/70">
-                    Marwari Patty Store
-                  </span>
-
-                  <a
-                    href={whatsappLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="touch-target inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-navy text-white text-xs font-poppins font-semibold hover:bg-gold hover:text-navy transition-colors min-h-[44px]"
-                    aria-label={`Enquire on WhatsApp about ${school.name}`}
-                  >
-                    <MessageSquare className="w-3.5 h-3.5 text-gold" />
-                    <span>Enquire</span>
-                  </a>
+                    <a
+                      href={whatsappLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="touch-target inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-navy text-white text-xs font-poppins font-semibold hover:bg-gold hover:text-navy transition-colors min-h-[44px]"
+                      aria-label={`Enquire on WhatsApp about ${school.name}`}
+                    >
+                      <MessageSquare className="w-3.5 h-3.5 text-gold" />
+                      <span>Enquire</span>
+                    </a>
+                  </div>
                 </div>
               </div>
             );
