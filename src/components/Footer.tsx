@@ -84,10 +84,10 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/accessories"
+                  href="/#uniform-articles"
                   className="hover:text-gold transition-colors min-h-[44px] flex items-center"
                 >
-                  Custom Monograms, Ties & Belts
+                  Uniform Articles &amp; Accessories
                 </Link>
               </li>
               <li>

@@ -9,7 +9,6 @@ import { businessDetails, buildWhatsAppLink, inquiryMessages } from "@/config/se
 
 const NAV_LINKS = [
   { label: "School Uniforms", href: "/schools" },
-  { label: "Accessories", href: "/accessories" },
   { label: "Daily & Ethnic", href: "/daily-ethnic" },
   { label: "Contact", href: "/contact" },
 ];

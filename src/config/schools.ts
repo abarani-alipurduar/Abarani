@@ -120,6 +120,22 @@ const defaultUniformItems = (schoolName: string): UniformItem[] => [
     inStock: true,
     tags: ["badge", "monogram", "crest", "pin"],
   },
+  {
+    id: "school-hoodie",
+    name: `${schoolName} Winter Zip Hoodie`,
+    category: "Outerwear",
+    description: "Warm fleece winter zip hoodie matched to school color standards.",
+    inStock: true,
+    tags: ["hoodie", "winter", "fleece", "zip"],
+  },
+  {
+    id: "house-uniform",
+    name: `${schoolName} House Uniform Set`,
+    category: "Shirts",
+    description: "Color-coded house uniform set for sports days and school house activities.",
+    inStock: true,
+    tags: ["house", "house uniform", "sports"],
+  },
 ];
 
 interface RawSchoolData {

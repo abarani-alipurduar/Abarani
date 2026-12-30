@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import SchoolSearch from "@/components/SchoolSearch";
+import UniformArticles from "@/components/UniformArticles";
 import { Scissors, MessageSquare } from "lucide-react";
 import { buildWhatsAppLink, inquiryMessages } from "@/config/seo";
 
@@ -36,6 +37,11 @@ export default function SchoolsDirectoryPage() {
           </h2>
           {/* Institutional Search & Featured List */}
           <SchoolSearch />
+
+          {/* Uniform Articles & Accessories (directly under featured schools) */}
+          <div className="mt-14 -mx-4 sm:-mx-6 lg:-mx-8">
+            <UniformArticles />
+          </div>
 
           {/* Tailoring Fallback Banner */}
           <div className="mt-16 bg-white rounded-3xl border-[1.5px] border-navy/18 p-8 sm:p-10 text-center max-w-3xl mx-auto shadow-[0_2px_8px_rgba(10,25,47,0.04)] hover:border-gold hover:shadow-[0_8px_24px_rgba(10,25,47,0.08)] transition-all">

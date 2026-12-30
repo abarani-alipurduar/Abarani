@@ -12,6 +12,7 @@ import {
   CheckCircle2
 } from "lucide-react";
 import SchoolSearch from "@/components/SchoolSearch";
+import UniformArticles from "@/components/UniformArticles";
 import { businessDetails, buildWhatsAppLink, inquiryMessages } from "@/config/seo";
 
 export default function HomePage() {
@@ -92,15 +93,15 @@ export default function HomePage() {
                 </span>
               </Link>
 
-              {/* Card 3: Accessories */}
-              <Link
-                href="/accessories"
+              {/* Card 3: Uniform Articles */}
+              <a
+                href="#uniform-articles"
                 className="bg-[#F4EEDF] hover:bg-white transition-all duration-300 rounded-3xl p-6 sm:p-8 flex items-center justify-center text-center shadow-sm border border-gold/20 hover:border-gold hover:shadow-md group min-h-[140px] sm:min-h-[170px]"
               >
                 <span className="font-serif sm:font-poppins text-navy font-bold text-base sm:text-lg group-hover:text-gold-dark transition-colors">
-                  Accessories
+                  Uniform Articles
                 </span>
-              </Link>
+              </a>
 
               {/* Card 4: Ethnic Wear */}
               <Link
@@ -143,7 +144,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Featured Collections: 3 Core Pillars */}
+      {/* Uniform Articles & Accessories Section (directly under the 9 featured schools) */}
+      <UniformArticles />
+
+      {/* Featured Collections: 2 Core Pillars */}
       <section className="py-16 bg-background border-t border-navy/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-12 space-y-2">
@@ -155,7 +159,7 @@ export default function HomePage() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
             {/* Pillar 1: School Uniforms */}
             <div className="bg-white rounded-3xl p-7 sm:p-8 border-[1.5px] border-navy/18 shadow-[0_2px_8px_rgba(10,25,47,0.04)] hover:border-gold hover:shadow-[0_8px_24px_rgba(10,25,47,0.08)] hover:-translate-y-0.5 flex flex-col justify-between transition-all duration-300">
               <div>
@@ -166,7 +170,7 @@ export default function HomePage() {
                   Institutional Uniforms
                 </h3>
                 <p className="text-sm text-charcoal leading-relaxed font-sans mb-4">
-                  Half &amp; full sleeve shirts, pleated skirts, tunics, trousers, blazers, and V-neck winter knit sweaters crafted from color-fast, breathable fabrics.
+                  Shirts, pants, pleated skirts, ties, belts, badges, socks, blazers, sweaters, hoodies, and house uniforms crafted from color-fast, breathable fabrics.
                 </p>
                 <ul className="text-xs space-y-2 text-charcoal font-sans mb-6">
                   <li className="flex items-center gap-2">
@@ -191,46 +195,11 @@ export default function HomePage() {
               </Link>
             </div>
 
-            {/* Pillar 2: Accessories */}
+            {/* Pillar 2: Daily & Traditional Wear */}
             <div className="bg-white rounded-3xl p-7 sm:p-8 border-[1.5px] border-navy/18 shadow-[0_2px_8px_rgba(10,25,47,0.04)] hover:border-gold hover:shadow-[0_8px_24px_rgba(10,25,47,0.08)] hover:-translate-y-0.5 flex flex-col justify-between transition-all duration-300">
               <div>
                 <span className="text-xs font-poppins font-semibold uppercase tracking-wider text-gold-antique block mb-2">
                   Pillar 02
-                </span>
-                <h3 className="font-serif text-xl font-bold text-navy mb-3">
-                  Official Accessories
-                </h3>
-                <p className="text-sm text-charcoal leading-relaxed font-sans mb-4">
-                  Embossed school crest buckle belts, woven striped ties, ribbed cotton socks, brass pin-back chest crest badges, and embroidered monogram patches.
-                </p>
-                <ul className="text-xs space-y-2 text-charcoal font-sans mb-6">
-                  <li className="flex items-center gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-emerald-700" />
-                    <span>Laser-engraved metal buckles</span>
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-emerald-700" />
-                    <span>Anti-fray jacquard tie weaves</span>
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-emerald-700" />
-                    <span>Sweat-wicking combed cotton socks</span>
-                  </li>
-                </ul>
-              </div>
-              <Link
-                href="/accessories"
-                className="btn-pill btn-pill-navy w-full text-center text-xs"
-              >
-                <span>View Accessories Catalog</span>
-              </Link>
-            </div>
-
-            {/* Pillar 3: Daily & Traditional Wear */}
-            <div className="bg-white rounded-3xl p-7 sm:p-8 border-[1.5px] border-navy/18 shadow-[0_2px_8px_rgba(10,25,47,0.04)] hover:border-gold hover:shadow-[0_8px_24px_rgba(10,25,47,0.08)] hover:-translate-y-0.5 flex flex-col justify-between transition-all duration-300">
-              <div>
-                <span className="text-xs font-poppins font-semibold uppercase tracking-wider text-gold-antique block mb-2">
-                  Pillar 03
                 </span>
                 <h3 className="font-serif text-xl font-bold text-navy mb-3">
                   Traditional &amp; Daily Wear
