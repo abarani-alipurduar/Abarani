@@ -443,7 +443,7 @@ const RAW_SCHOOLS: RawSchoolData[] = [
     aliases: ["Little Flowers", "Little Flowers School", "LFS", "Little Flowers Tapsikhata"],
     featured: true,
     featuredOrder: 9,
-    uniformImage: "/images/uniforms/little-flowers.jpg",
+    uniformImage: "/images/uniforms/little-flowers-v2.jpg",
     imageFit: "contain",
     level: "Primary",
   },
