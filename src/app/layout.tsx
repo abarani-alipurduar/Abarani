@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://abarani.in"),
   title: "Abarani Cloth Shop — School Uniforms & Tailoring, Alipurduar",
   description:
-    "Alipurduar's primary school uniform supplier & institutional tailoring partner since 1960 at Marwari Patty, Rishi Road. Official uniforms, accessories, and Bengali ethnic wear.",
+    "Alipurduar's primary school uniform supplier & institutional tailoring partner at Marwari Patty, Rishi Road. Official uniforms, articles, and Bengali ethnic wear.",
   keywords: [
     "Abarani Cloth Shop",
     "Abarani Alipurduar",
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Abarani Cloth Shop (আবরনী) — School Uniforms & Tailoring | Alipurduar",
     description:
-      "Alipurduar's premier school uniform supplier since 1960. Standard partner uniform collections and bespoke tailoring at Marwari Patty, Rishi Road.",
+      "Alipurduar's premier school uniform supplier. Standard partner uniform collections and bespoke tailoring at Marwari Patty, Rishi Road.",
     url: "https://abarani.in",
     siteName: "Abarani Cloth Shop",
     locale: "en_IN",
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Abarani Cloth Shop — School Uniforms & Tailoring | Alipurduar",
     description:
-      "Alipurduar's trusted uniform & institutional tailoring partner since 1960 at Marwari Patty, Rishi Road.",
+      "Alipurduar's trusted uniform & institutional tailoring partner at Marwari Patty, Rishi Road.",
     images: ["https://abarani.in/logo.jpg"],
   },
   alternates: {

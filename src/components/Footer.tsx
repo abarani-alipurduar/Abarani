@@ -16,7 +16,7 @@ export default function Footer() {
           <div className="flex flex-col items-start space-y-4">
             <Logo size="md" variant="light" href="/" />
             <p className="text-sm text-pearl/80 leading-relaxed font-sans pt-2">
-              Founded in 1960 in Alipurduar, Abarani Cloth Shop is the region’s premier institutional tailor and school uniform manufacturer, supplying over 124+ schools and institutions across Dooars and North Bengal.
+              Abarani Cloth Shop is Alipurduar’s institutional tailor and school uniform manufacturer, supplying over 125+ schools and institutions across Dooars and North Bengal.
             </p>
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-pearl/5 border border-gold/30 text-xs font-poppins text-gold">
               <ShieldCheck className="w-3.5 h-3.5" />
@@ -156,10 +156,6 @@ export default function Footer() {
             &copy; {currentYear} Abarani Cloth Shop (আবরনী). All Rights Reserved. Marwari Patty, Alipurduar.
           </p>
           <div className="flex items-center space-x-6">
-            <span className="text-gold font-semibold tracking-wider">
-              ESTD. 1960
-            </span>
-            <span>•</span>
             <Link href="/contact" className="hover:text-gold transition-colors">
               Store Directions
             </Link>

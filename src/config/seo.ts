@@ -4,7 +4,6 @@ export const businessDetails = {
   name: "Abarani Cloth Shop",
   bengaliName: "আবরনী",
   legalName: "Abarani Cloth Shop",
-  establishedYear: 1960,
   address: "Marwari Patty, FGJF+5JM, Rishi Rd, Alipurduar, West Bengal 736121",
   streetAddress: "Marwari Patty, Rishi Road",
   addressLocality: "Alipurduar",
@@ -104,7 +103,7 @@ export function generateLocalBusinessSchema() {
     name: businessDetails.name,
     alternateName: businessDetails.bengaliName,
     description:
-      "Founded in 1960, Abarani Cloth Shop is Alipurduar's primary school uniform manufacturer and institutional tailoring partner for 124+ schools and institutions across Dooars, West Bengal.",
+      "Abarani Cloth Shop is Alipurduar's primary school uniform manufacturer and institutional tailoring partner for 125+ schools and institutions across Dooars, West Bengal.",
     url: "https://abarani.in",
     image: "https://abarani.in/logo.jpg",
     telephone: businessDetails.telephone,
@@ -130,7 +129,6 @@ export function generateLocalBusinessSchema() {
       "@type": "Person",
       name: "Abarani Heritage Tailors",
     },
-    foundingDate: "1960",
     areaServed: [
       {
         "@type": "AdministrativeArea",

@@ -16,7 +16,7 @@ import { businessDetails, buildWhatsAppLink, inquiryMessages } from "@/config/se
 export const metadata: Metadata = {
   title: "Contact & Store Location | Abarani Cloth Shop Alipurduar",
   description:
-    "Store address, live Google Map, operating hours, and direct contact for Abarani Cloth Shop (Estd. 1960). Located at Marwari Patty, FGJF+5JM, Rishi Road, Alipurduar, West Bengal 736121.",
+    "Store address, live Google Map, operating hours, and direct contact for Abarani Cloth Shop. Located at Marwari Patty, FGJF+5JM, Rishi Road, Alipurduar, West Bengal 736121.",
   alternates: {
     canonical: "https://abarani.in/contact",
   },

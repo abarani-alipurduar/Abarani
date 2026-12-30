@@ -101,11 +101,11 @@ export default function DailyEthnicPage() {
       <section className="bg-navy py-16 sm:py-20 text-center text-white border-b border-navy-dark">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-3">
           <h1 className="font-serif text-3xl sm:text-5xl font-bold text-white tracking-tight">
-            Traditional Bengali Dhotis &amp; Ethnic Wear
+            Ethnic Wear
           </h1>
 
           <p className="font-sans text-sm sm:text-base text-white/85 max-w-2xl mx-auto leading-relaxed">
-            Beyond school uniforms, Abarani has preserved the tradition of pure cotton ceremonial dhotis, pandit dhotis, and festive young girls sarees for Alipurduar families since 1960.
+            Beyond school uniforms, Abarani offers pure cotton ceremonial dhotis, pandit dhotis, and festive young girls sarees for Alipurduar families.
           </p>
         </div>
       </section>

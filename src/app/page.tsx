@@ -42,7 +42,7 @@ export default function HomePage() {
 
               {/* Clean Subtitle */}
               <p className="font-sans text-base sm:text-lg text-white/85 max-w-xl leading-relaxed mx-auto lg:mx-0">
-                Your trusted destination for all school uniform and tailoring needs. Founded in 1960 at Marwari Patty, Alipurduar.
+                Your trusted destination for all school uniform and tailoring needs at Marwari Patty, Alipurduar.
               </p>
 
               {/* Direct Action Triggers */}
