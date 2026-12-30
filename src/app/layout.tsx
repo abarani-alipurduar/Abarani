@@ -4,7 +4,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import StickyWhatsAppBar from "@/components/StickyWhatsAppBar";
-import { generateLocalBusinessSchema, businessDetails } from "@/config/seo";
+import { generateLocalBusinessSchema } from "@/config/seo";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -110,8 +110,14 @@ export default function RootLayout({
         />
       </head>
       <body className="bg-ivory text-charcoal font-sans antialiased min-h-screen flex flex-col selection:bg-gold/30 selection:text-navy">
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:px-4 focus:py-2.5 focus:rounded-full focus:bg-navy focus:text-pearl focus:border focus:border-gold focus:text-xs focus:font-poppins focus:font-semibold"
+        >
+          Skip to main content
+        </a>
         <Header />
-        <main className="flex-1 w-full">{children}</main>
+        <main id="main-content" className="flex-1 w-full">{children}</main>
         <Footer />
         <StickyWhatsAppBar />
       </body>

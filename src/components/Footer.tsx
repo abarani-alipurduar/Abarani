@@ -45,17 +45,17 @@ export default function Footer() {
                 <span>Open All 7 Days: 9:00 AM – 9:00 PM</span>
               </li>
               <li className="flex items-start gap-2.5">
-                <Phone className="w-4 h-4 text-gold flex-shrink-0 mt-1" />
-                <div className="flex flex-col gap-0.5">
+                <Phone className="w-4 h-4 text-gold flex-shrink-0 mt-3" />
+                <div className="flex flex-col">
                   <a
                     href={`tel:${businessDetails.telephone}`}
-                    className="hover:text-gold transition-colors font-medium"
+                    className="hover:text-gold transition-colors font-medium min-h-[44px] inline-flex items-center"
                   >
                     Call: {businessDetails.displayPhone}
                   </a>
                   <a
                     href={`tel:${businessDetails.secondaryTelephone}`}
-                    className="hover:text-gold transition-colors font-medium"
+                    className="hover:text-gold transition-colors font-medium min-h-[44px] inline-flex items-center"
                   >
                     Call / WhatsApp: {businessDetails.displaySecondaryPhone}
                   </a>
@@ -155,18 +155,18 @@ export default function Footer() {
           <p>
             &copy; {currentYear} Abarani Cloth Shop (আবরনী). All Rights Reserved. Marwari Patty, Alipurduar.
           </p>
-          <div className="flex items-center space-x-6">
-            <Link href="/contact" className="hover:text-gold transition-colors">
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-1">
+            <Link href="/contact" className="hover:text-gold transition-colors min-h-[44px] inline-flex items-center">
               Store Directions
             </Link>
-            <span>•</span>
+            <span aria-hidden="true">•</span>
             <a
               href={buildWhatsAppLink(inquiryMessages.general())}
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-gold transition-colors inline-flex items-center gap-1"
+              className="hover:text-gold transition-colors min-h-[44px] inline-flex items-center gap-1.5"
             >
-              <MessageSquare className="w-3 h-3 text-gold" />
+              <MessageSquare className="w-3.5 h-3.5 text-gold" />
               <span>WhatsApp Direct</span>
             </a>
           </div>

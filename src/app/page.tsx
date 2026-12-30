@@ -1,15 +1,11 @@
 import Link from "next/link";
 import Image from "next/image";
 import { 
-  ShieldCheck, 
-  Scissors, 
-  Building2, 
   Clock, 
   MapPin, 
   ArrowRight, 
   MessageSquare, 
   Phone,
-  Sparkles,
   CheckCircle2
 } from "lucide-react";
 import SchoolSearch from "@/components/SchoolSearch";

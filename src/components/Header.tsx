@@ -14,17 +14,15 @@ const NAV_LINKS = [
 ];
 
 export default function Header() {
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const pathname = usePathname();
-
-  // Close mobile drawer on route change or Escape key
-  useEffect(() => {
-    setMobileMenuOpen(false);
-  }, [pathname]);
+  const [drawerPath, setDrawerPath] = useState<string | null>(null);
+  const mobileMenuOpen = drawerPath === pathname;
+  const closeMenu = () => setDrawerPath(null);
+  const toggleMenu = () => setDrawerPath((prev) => (prev === pathname ? null : pathname));
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setMobileMenuOpen(false);
+      if (e.key === "Escape") setDrawerPath(null);
     };
     if (mobileMenuOpen) {
       document.body.style.overflow = "hidden";
@@ -73,7 +71,7 @@ export default function Header() {
           <div className="flex lg:hidden items-center">
             <button
               type="button"
-              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              onClick={toggleMenu}
               className="touch-target p-2 rounded-lg text-navy hover:text-gold transition-colors flex items-center justify-center focus:outline-none focus-visible:ring-2 focus-visible:ring-gold"
               aria-expanded={mobileMenuOpen}
               aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
@@ -94,7 +92,7 @@ export default function Header() {
           className="fixed inset-0 z-50 lg:hidden flex justify-end bg-navy/60 backdrop-blur-sm"
           role="dialog"
           aria-modal="true"
-          onClick={() => setMobileMenuOpen(false)}
+          onClick={closeMenu}
         >
           <div
             className="w-full max-w-xs sm:max-w-sm bg-[#F2EEE7] h-[100dvh] flex flex-col shadow-2xl p-6 overflow-y-auto"
@@ -105,7 +103,7 @@ export default function Header() {
               <Logo size="sm" variant="dark" href="/" />
               <button
                 type="button"
-                onClick={() => setMobileMenuOpen(false)}
+                onClick={closeMenu}
                 className="touch-target p-2 text-navy hover:text-gold transition-colors flex items-center justify-center rounded-lg"
                 aria-label="Close navigation drawer"
               >

@@ -1,5 +1,5 @@
 import { Metadata } from "next";
-import { Sparkles, MessageSquare, Phone, CheckCircle2, HeartHandshake } from "lucide-react";
+import { MessageSquare, Phone, CheckCircle2, HeartHandshake } from "lucide-react";
 import { businessDetails, buildWhatsAppLink, inquiryMessages } from "@/config/seo";
 
 export const metadata: Metadata = {

@@ -102,22 +102,22 @@ export default function ContactPage() {
                         <h3 className="font-poppins text-xs uppercase tracking-wider font-bold text-navy">
                           Direct Contact Desk
                         </h3>
-                        <p className="text-sm text-charcoal font-sans mt-1">
-                          Call:{" "}
+                        <div className="text-sm text-charcoal font-sans mt-1 flex flex-wrap items-center gap-x-2">
+                          <span>Call:</span>
                           <a
                             href={`tel:${businessDetails.telephone}`}
-                            className="font-bold text-navy hover:text-gold transition-colors"
+                            className="font-bold text-navy hover:text-gold-dark transition-colors min-h-[44px] inline-flex items-center"
                           >
                             {businessDetails.displayPhone}
                           </a>
-                          {" / "}
+                          <span aria-hidden="true">/</span>
                           <a
                             href={`tel:${businessDetails.secondaryTelephone}`}
-                            className="font-bold text-navy hover:text-gold transition-colors"
+                            className="font-bold text-navy hover:text-gold-dark transition-colors min-h-[44px] inline-flex items-center"
                           >
                             {businessDetails.displaySecondaryPhone}
                           </a>
-                        </p>
+                        </div>
                         <p className="text-xs text-charcoal/80 font-sans mt-0.5">
                           WhatsApp: <strong className="text-navy">{businessDetails.displayWhatsApp}</strong>
                         </p>

@@ -7,7 +7,7 @@
   --color-navy-dark: #071224;
   --color-navy-light: #162C4E;
   --color-gold: #C5A059;
-  --color-gold-dark: #8C6809;
+  --color-gold-dark: #7F5E06;
   --color-gold-light: #F3E5AB;
   --color-ivory: #EDE8DE;
   --color-ivory-dark: #E2DBD0;
@@ -65,7 +65,7 @@ input, select, textarea {
 
 /* Accessible antique gold for text/icons on light ivory backgrounds (contrast ratio > 4.5:1) */
 .text-gold-antique {
-  color: #8C6809;
+  color: #7F5E06;
 }
 
 /* Focus Visible outlines */
