@@ -3,9 +3,9 @@ import { Sparkles, MessageSquare, Phone, CheckCircle2, HeartHandshake } from "lu
 import { businessDetails, buildWhatsAppLink, inquiryMessages } from "@/config/seo";
 
 export const metadata: Metadata = {
-  title: "Traditional Bengali Dhotis & Kids Sarees | Abarani Cloth Shop Alipurduar",
+  title: "Ethnic Wear: Colourful Dhotis & Sarees | Abarani Cloth Shop Alipurduar",
   description:
-    "Explore traditional Bengali ethnic wear: pure cotton border dhotis, pandit dhotis, silk puja dhotis, and ready-to-wear festival sarees for young girls. Handpicked fabrics at Marwari Patty, Alipurduar.",
+    "Explore ethnic wear at Abarani Cloth Shop: colourful dhotis, kids ready-to-wear sarees, all types of sarees, and festive cotton wear at Marwari Patty, Alipurduar.",
   alternates: {
     canonical: "https://abarani.in/daily-ethnic",
   },
@@ -21,27 +21,39 @@ interface EthnicItem {
 
 const ETHNIC_COLLECTION: EthnicItem[] = [
   {
-    id: "pandit-dhoti",
-    name: "Traditional Bengali Pandit Dhoti",
-    category: "Men's Traditional Dhotis",
-    description: "Finely spun 100% pure cotton dhoti crafted for puja ceremonies, Vedic rituals, and formal auspicious gatherings.",
+    id: "colourful-dhoti",
+    name: "Colourful Dhoti",
+    category: "Men's Ethnic Wear",
+    description: "Soft, breathable cotton dhotis available in a wide range of vibrant colours for pujas, festivals, and traditional occasions.",
     highlights: [
-      "Ultra-soft fine cotton with exceptional breathability",
-      "Traditional red and marigold contrast woven borders",
-      "Full standard length (4.5 meters) for traditional Bengali draping",
-      "Starch-free comfortable feel",
+      "Soft fine cotton with comfortable all-day breathability",
+      "Available in yellow, maroon, white, cream, and festive colours",
+      "Standard 4.5-metre length for traditional Bengali draping",
+      "Starch-free feel with neat contrast woven borders",
     ],
   },
   {
-    id: "cotton-border-dhoti",
-    name: "Classic Cotton Zari Border Dhoti",
-    category: "Men's Traditional Dhotis",
-    description: "Traditional cream and unbleached cotton dhoti bordered with elegant gold and temple-weave motifs.",
+    id: "kids-festival-saree",
+    name: "Kids Ready-to-Wear Saree",
+    category: "Kids Ethnic Sarees",
+    description: "Pre-stitched cotton saree made for young girls attending Saraswati Puja, school functions, and family celebrations.",
     highlights: [
-      "Authentic Bengal handloom-inspired texture",
-      "Tarnish-resistant fine metallic zari border",
-      "Comfortable for day-long festival celebrations",
-      "Pairs naturally with traditional Bengali kurtas",
+      "Pre-pleated with an adjustable comfort waistband",
+      "No complex draping needed; easy to wear in seconds",
+      "Lightweight cotton that lets children move freely",
+      "Available in yellow, red, basanti, and festive shades",
+    ],
+  },
+  {
+    id: "all-types-of-saree",
+    name: "All Types of Saree",
+    category: "Sarees",
+    description: "A wide selection of daily, festive, and ceremonial sarees in cotton, tant, silk, and blended fabrics stocked at our store.",
+    highlights: [
+      "Everyday cotton, tant, handloom-style, and silk options",
+      "Traditional red, gold zari, and contemporary woven borders",
+      "Styles suited for pujas, weddings, gifting, and daily wear",
+      "Fresh colour combinations kept in stock year-round",
     ],
   },
   {
@@ -54,18 +66,6 @@ const ETHNIC_COLLECTION: EthnicItem[] = [
       "Complete set including formal ceremonial uttorio",
       "Crease-resistant fabric maintaining sharp pleats",
       "Available in cream, ivory, and soft gold tones",
-    ],
-  },
-  {
-    id: "kids-festival-saree",
-    name: "Young Girls Ready-to-Wear Festival Saree",
-    category: "Kids Ethnic Sarees",
-    description: "Pre-stitched traditional cotton saree designed specifically for young schoolgirls attending Saraswati Puja and cultural recitals.",
-    highlights: [
-      "Pre-pleated with adjustable comfort waistband",
-      "No complex draping required; fits in seconds",
-      "Pure lightweight cotton ensuring ease of movement",
-      "Vibrant traditional yellow, red, and basanti shades",
     ],
   },
   {
