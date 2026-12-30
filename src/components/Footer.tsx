@@ -44,14 +44,22 @@ export default function Footer() {
                 <Clock className="w-4 h-4 text-gold flex-shrink-0" />
                 <span>Open All 7 Days: 9:00 AM – 9:00 PM</span>
               </li>
-              <li className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-gold flex-shrink-0" />
-                <a
-                  href={`tel:${businessDetails.telephone}`}
-                  className="hover:text-gold transition-colors font-medium"
-                >
-                  {businessDetails.displayPhone}
-                </a>
+              <li className="flex items-start gap-2.5">
+                <Phone className="w-4 h-4 text-gold flex-shrink-0 mt-1" />
+                <div className="flex flex-col gap-0.5">
+                  <a
+                    href={`tel:${businessDetails.telephone}`}
+                    className="hover:text-gold transition-colors font-medium"
+                  >
+                    Call: {businessDetails.displayPhone}
+                  </a>
+                  <a
+                    href={`tel:${businessDetails.secondaryTelephone}`}
+                    className="hover:text-gold transition-colors font-medium"
+                  >
+                    Call / WhatsApp: {businessDetails.displaySecondaryPhone}
+                  </a>
+                </div>
               </li>
             </ul>
 

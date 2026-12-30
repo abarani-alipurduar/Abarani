@@ -153,7 +153,15 @@ export default function Header() {
                 className="btn-pill btn-pill-outline w-full text-center"
               >
                 <Phone className="w-4 h-4 text-gold" />
-                <span>Call Store ({businessDetails.displayPhone})</span>
+                <span>Call ({businessDetails.displayPhone})</span>
+              </a>
+
+              <a
+                href={`tel:${businessDetails.secondaryTelephone}`}
+                className="btn-pill btn-pill-outline w-full text-center"
+              >
+                <Phone className="w-4 h-4 text-gold" />
+                <span>Call ({businessDetails.displaySecondaryPhone})</span>
               </a>
 
               <a

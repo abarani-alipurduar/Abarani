@@ -59,7 +59,7 @@ export default function UniformArticles() {
             ))}
           </ul>
 
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5">
+          <div className="flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-3">
             <a
               href={whatsappUrl}
               target="_blank"
@@ -75,7 +75,15 @@ export default function UniformArticles() {
               className="btn-pill btn-pill-outline w-full sm:w-auto"
             >
               <Phone className="w-3.5 h-3.5 text-gold-dark" />
-              <span>Call Store ({businessDetails.displayPhone})</span>
+              <span>Call ({businessDetails.displayPhone})</span>
+            </a>
+
+            <a
+              href={`tel:${businessDetails.secondaryTelephone}`}
+              className="btn-pill btn-pill-outline w-full sm:w-auto"
+            >
+              <Phone className="w-3.5 h-3.5 text-gold-dark" />
+              <span>Call ({businessDetails.displaySecondaryPhone})</span>
             </a>
           </div>
         </div>

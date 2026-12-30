@@ -103,16 +103,23 @@ export default function ContactPage() {
                           Direct Contact Desk
                         </h3>
                         <p className="text-sm text-charcoal font-sans mt-1">
-                          Telephone:{" "}
+                          Call:{" "}
                           <a
                             href={`tel:${businessDetails.telephone}`}
                             className="font-bold text-navy hover:text-gold transition-colors"
                           >
                             {businessDetails.displayPhone}
                           </a>
+                          {" / "}
+                          <a
+                            href={`tel:${businessDetails.secondaryTelephone}`}
+                            className="font-bold text-navy hover:text-gold transition-colors"
+                          >
+                            {businessDetails.displaySecondaryPhone}
+                          </a>
                         </p>
                         <p className="text-xs text-charcoal/80 font-sans mt-0.5">
-                          WhatsApp: <strong className="text-navy">{businessDetails.displayPhone}</strong>
+                          WhatsApp: <strong className="text-navy">{businessDetails.displayWhatsApp}</strong>
                         </p>
                       </div>
                     </div>
@@ -128,16 +135,25 @@ export default function ContactPage() {
                     className="btn-pill btn-pill-gold w-full text-center"
                   >
                     <MessageSquare className="w-4 h-4 text-navy" />
-                    <span>Instant WhatsApp Enquiry</span>
+                    <span>WhatsApp ({businessDetails.displayWhatsApp})</span>
                   </a>
 
-                  <a
-                    href={`tel:${businessDetails.telephone}`}
-                    className="btn-pill btn-pill-navy w-full text-center"
-                  >
-                    <Phone className="w-3.5 h-3.5 text-gold" />
-                    <span>Call Showroom ({businessDetails.displayPhone})</span>
-                  </a>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <a
+                      href={`tel:${businessDetails.telephone}`}
+                      className="btn-pill btn-pill-navy w-full text-center text-[11px] px-3"
+                    >
+                      <Phone className="w-3.5 h-3.5 text-gold flex-shrink-0" />
+                      <span>{businessDetails.displayPhone}</span>
+                    </a>
+                    <a
+                      href={`tel:${businessDetails.secondaryTelephone}`}
+                      className="btn-pill btn-pill-outline w-full text-center text-[11px] px-3"
+                    >
+                      <Phone className="w-3.5 h-3.5 text-gold-dark flex-shrink-0" />
+                      <span>{businessDetails.displaySecondaryPhone}</span>
+                    </a>
+                  </div>
 
                   <a
                     href={businessDetails.googleMapsUrl}

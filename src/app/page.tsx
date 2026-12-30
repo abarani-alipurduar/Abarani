@@ -277,6 +277,14 @@ export default function HomePage() {
                   <Phone className="w-4 h-4 text-gold" />
                   <span>Call {businessDetails.displayPhone}</span>
                 </a>
+
+                <a
+                  href={`tel:${businessDetails.secondaryTelephone}`}
+                  className="btn-pill btn-pill-outline !text-pearl !border-pearl/40 hover:!border-gold hover:!text-gold"
+                >
+                  <Phone className="w-4 h-4 text-gold" />
+                  <span>Call {businessDetails.displaySecondaryPhone}</span>
+                </a>
               </div>
             </div>
 
