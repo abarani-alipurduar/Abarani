@@ -72,80 +72,52 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Right Column: 2x2 Non-Clickable Showcase Labels with Photos */}
+            {/* Right Column: 2x2 Non-Clickable Showcase Photo Tiles (original rectangular shape, no captions) */}
             <div className="lg:col-span-5 grid grid-cols-2 gap-4 sm:gap-5">
-              {/* Label 1: School Uniforms */}
-              <div className="bg-[#F4EEDF] rounded-3xl overflow-hidden shadow-sm border border-gold/25 flex flex-col">
-                <div className="relative w-full aspect-square bg-white border-b border-navy/10 overflow-hidden">
-                  <Image
-                    src="/images/hero/school-uniforms.jpg"
-                    alt="School uniforms showcase"
-                    fill
-                    sizes="(max-width: 1024px) 45vw, 220px"
-                    className="object-contain p-1.5"
-                    priority
-                  />
-                </div>
-                <div className="px-3 py-3 text-center">
-                  <span className="font-serif sm:font-poppins text-navy font-bold text-sm sm:text-base">
-                    School Uniforms
-                  </span>
-                </div>
+              {/* Tile 1: School Uniforms */}
+              <div className="relative bg-white rounded-3xl overflow-hidden shadow-sm border border-gold/25 min-h-[140px] sm:min-h-[170px]">
+                <Image
+                  src="/images/hero/school-uniforms.jpg"
+                  alt="School uniforms showcase"
+                  fill
+                  sizes="(max-width: 1024px) 45vw, 220px"
+                  className="object-contain p-1.5"
+                  priority
+                />
               </div>
 
-              {/* Label 2: Tailoring */}
-              <div className="bg-[#F4EEDF] rounded-3xl overflow-hidden shadow-sm border border-gold/25 flex flex-col">
-                <div className="relative w-full aspect-square bg-[#EDEDED] border-b border-navy/10 overflow-hidden">
-                  <Image
-                    src="/images/hero/tailoring.jpg"
-                    alt="Tailored formal shirt, trousers, and blazer"
-                    fill
-                    sizes="(max-width: 1024px) 45vw, 220px"
-                    className="object-cover"
-                    priority
-                  />
-                </div>
-                <div className="px-3 py-3 text-center">
-                  <span className="font-serif sm:font-poppins text-navy font-bold text-sm sm:text-base">
-                    Tailoring
-                  </span>
-                </div>
+              {/* Tile 2: Tailoring */}
+              <div className="relative bg-[#EDEDED] rounded-3xl overflow-hidden shadow-sm border border-gold/25 min-h-[140px] sm:min-h-[170px]">
+                <Image
+                  src="/images/hero/tailoring.jpg"
+                  alt="Tailored formal shirt, trousers, and blazer"
+                  fill
+                  sizes="(max-width: 1024px) 45vw, 220px"
+                  className="object-cover"
+                  priority
+                />
               </div>
 
-              {/* Label 3: Daily & Casual Wear */}
-              <div className="bg-[#F4EEDF] rounded-3xl overflow-hidden shadow-sm border border-gold/25 flex flex-col">
-                <div className="relative w-full aspect-square bg-[#EDEDED] border-b border-navy/10 overflow-hidden">
-                  <Image
-                    src="/images/hero/casual-wear.jpg"
-                    alt="Casual and daily wear tees, knitwear, and jeans"
-                    fill
-                    sizes="(max-width: 1024px) 45vw, 220px"
-                    className="object-cover"
-                  />
-                </div>
-                <div className="px-3 py-3 text-center">
-                  <span className="font-serif sm:font-poppins text-navy font-bold text-sm sm:text-base">
-                    Daily &amp; Casual
-                  </span>
-                </div>
+              {/* Tile 3: Daily & Casual Wear */}
+              <div className="relative bg-[#EDEDED] rounded-3xl overflow-hidden shadow-sm border border-gold/25 min-h-[140px] sm:min-h-[170px]">
+                <Image
+                  src="/images/hero/casual-wear.jpg"
+                  alt="Casual and daily wear tees, knitwear, and jeans"
+                  fill
+                  sizes="(max-width: 1024px) 45vw, 220px"
+                  className="object-cover"
+                />
               </div>
 
-              {/* Label 4: Ethnic Wear */}
-              <div className="bg-[#F4EEDF] rounded-3xl overflow-hidden shadow-sm border border-gold/25 flex flex-col">
-                <div className="relative w-full aspect-square bg-[#EDEDED] border-b border-navy/10 overflow-hidden">
-                  <Image
-                    src="/images/hero/ethnic-wear.jpg"
-                    alt="Ethnic kurta-pajama and zari-border saree"
-                    fill
-                    sizes="(max-width: 1024px) 45vw, 220px"
-                    className="object-cover"
-                  />
-                </div>
-                <div className="px-3 py-3 text-center">
-                  <span className="font-serif sm:font-poppins text-navy font-bold text-sm sm:text-base">
-                    Ethnic Wear
-                  </span>
-                </div>
+              {/* Tile 4: Ethnic Wear */}
+              <div className="relative bg-[#EDEDED] rounded-3xl overflow-hidden shadow-sm border border-gold/25 min-h-[140px] sm:min-h-[170px]">
+                <Image
+                  src="/images/hero/ethnic-wear.jpg"
+                  alt="Ethnic kurta-pajama and zari-border saree"
+                  fill
+                  sizes="(max-width: 1024px) 45vw, 220px"
+                  className="object-cover"
+                />
               </div>
             </div>
           </div>
