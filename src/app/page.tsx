@@ -170,7 +170,7 @@ export default function HomePage() {
                   Institutional Uniforms
                 </h3>
                 <p className="text-sm text-charcoal leading-relaxed font-sans mb-4">
-                  Shirts, pants, pleated skirts, ties, belts, badges, socks, blazers, sweaters, hoodies, and house uniforms crafted from color-fast, breathable fabrics.
+                  Shirts, pants, pleated skirts, ties, tie pins, belts, badges, socks, blazers, sweaters, hoodies, and house uniforms crafted from color-fast, breathable fabrics.
                 </p>
                 <ul className="text-xs space-y-2 text-charcoal font-sans mb-6">
                   <li className="flex items-center gap-2">

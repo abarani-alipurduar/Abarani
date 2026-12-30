@@ -97,6 +97,14 @@ const defaultUniformItems = (schoolName: string): UniformItem[] => [
     tags: ["tie", "necktie", "accessories"],
   },
   {
+    id: "school-tie-pin",
+    name: `${schoolName} Crest Tie Pin`,
+    category: "Accessories",
+    description: "Polished brass tie pin designed to match official school necktie colors.",
+    inStock: true,
+    tags: ["tie pin", "pin", "tie", "accessories"],
+  },
+  {
     id: "school-belt",
     name: `${schoolName} Embossed Metal Buckle Belt`,
     category: "Accessories",

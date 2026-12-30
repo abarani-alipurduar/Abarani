@@ -8,6 +8,7 @@ import {
   Sparkles,
   Snowflake,
   Users,
+  Pin,
   MessageSquare,
   CheckCircle2,
 } from "lucide-react";
@@ -16,7 +17,7 @@ import { buildWhatsAppLink } from "@/config/seo";
 interface UniformArticle {
   name: string;
   tag: string;
-  icon: "shirt" | "pant" | "skirt" | "tie" | "belt" | "badge" | "socks" | "blazer" | "sweater" | "hoodie" | "house";
+  icon: "shirt" | "pant" | "skirt" | "tie" | "tie-pin" | "belt" | "badge" | "socks" | "blazer" | "sweater" | "hoodie" | "house";
 }
 
 const UNIFORM_ARTICLES: UniformArticle[] = [
@@ -24,6 +25,7 @@ const UNIFORM_ARTICLES: UniformArticle[] = [
   { name: "Pant", tag: "Regular & Elastic Waist", icon: "pant" },
   { name: "Skirt", tag: "Box Pleated & Tunic", icon: "skirt" },
   { name: "Tie", tag: "Woven & Clip-On", icon: "tie" },
+  { name: "Tie Pin", tag: "Polished Brass & Crest", icon: "tie-pin" },
   { name: "Belt", tag: "Webbed & Crest Buckle", icon: "belt" },
   { name: "Badge", tag: "Metal & Embroidered", icon: "badge" },
   { name: "Socks", tag: "Combed Cotton Ribbed", icon: "socks" },
@@ -44,6 +46,8 @@ function ArticleIcon({ type }: { type: UniformArticle["icon"] }) {
       return <Sparkles className={cls} />;
     case "tie":
       return <Ribbon className={cls} />;
+    case "tie-pin":
+      return <Pin className={cls} />;
     case "belt":
       return <Layers className={cls} />;
     case "badge":
@@ -76,7 +80,7 @@ export default function UniformArticles() {
             Uniform Articles &amp; Accessories
           </h2>
           <p className="text-sm sm:text-base text-charcoal font-sans">
-            Complete school uniform articles stocked and tailored to institution standards at Marwari Patty, Alipurduar.
+            Complete 12-item school uniform articles stocked and tailored to institution standards at Marwari Patty, Alipurduar.
           </p>
         </div>
 
@@ -124,33 +128,29 @@ export default function UniformArticles() {
               </div>
             );
           })}
+        </div>
 
-          {/* Symmetrical 12th Card: Complete Uniform Bundle Enquiry */}
-          <div className="bg-navy rounded-3xl border-[1.5px] border-gold/40 p-5 sm:p-6 flex flex-col justify-between text-pearl shadow-[0_2px_8px_rgba(10,25,47,0.08)]">
-            <div className="space-y-2">
-              <span className="text-[11px] font-poppins font-semibold uppercase tracking-wider text-gold">
-                Complete Set
-              </span>
-              <h3 className="font-serif text-lg font-bold text-pearl leading-snug">
-                Need a Full Set?
-              </h3>
-              <p className="text-xs text-pearl/80 font-sans leading-relaxed">
-                Send your school name and size on WhatsApp to confirm all articles together.
-              </p>
-            </div>
-
-            <a
-              href={buildWhatsAppLink(
-                "Hi Abarani, I would like to enquire about a complete school uniform set (Shirt, Pant/Skirt, Tie, Belt, Badge, Socks, Blazer/Sweater/Hoodie, House Uniform)."
-              )}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="touch-target mt-4 px-4 py-2 rounded-full bg-gold text-navy font-poppins text-xs font-bold hover:bg-[#F3E5AB] transition-colors inline-flex items-center justify-center gap-1.5"
-            >
-              <MessageSquare className="w-3.5 h-3.5" />
-              <span>Ask Store</span>
-            </a>
+        {/* Full-Set WhatsApp CTA Banner */}
+        <div className="mt-10 bg-navy rounded-3xl border-[1.5px] border-gold/40 p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-pearl shadow-[0_2px_8px_rgba(10,25,47,0.08)]">
+          <div className="text-center sm:text-left">
+            <h3 className="font-serif text-lg sm:text-xl font-bold text-pearl">
+              Need a Complete Uniform Set?
+            </h3>
+            <p className="text-xs sm:text-sm text-pearl/80 font-sans mt-1">
+              Send your school name and size on WhatsApp to confirm all 12 uniform articles together.
+            </p>
           </div>
+          <a
+            href={buildWhatsAppLink(
+              "Hi Abarani, I would like to enquire about a complete school uniform set (Shirt, Pant, Skirt, Tie, Tie Pin, Belt, Badge, Socks, Blazer, Sweater, Hoodie, House Uniform)."
+            )}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-pill btn-pill-gold flex-shrink-0 w-full sm:w-auto"
+          >
+            <MessageSquare className="w-4 h-4 text-navy" />
+            <span>Ask Store</span>
+          </a>
         </div>
       </div>
     </section>
