@@ -13,9 +13,9 @@ export const businessDetails = {
   addressCountry: "IN",
   plusCode: "FGJF+5JM",
   googleMapsUrl: "https://share.google/5BjKqnTebwRea1bhZ",
-  telephone: "+91-9876543210",
-  whatsappNumber: "919876543210",
-  displayPhone: "+91 98765 43210",
+  telephone: "+91-9679249424",
+  whatsappNumber: "919679249424",
+  displayPhone: "+91 96792 49424",
   email: "contact@abarani.in",
   openingHours: "Mo-Su 09:00-21:00",
   openingHoursSpecification: [
