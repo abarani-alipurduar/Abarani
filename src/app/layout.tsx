@@ -25,6 +25,8 @@ const inter = Inter({
   display: "swap",
 });
 
+const siteUrl = "https://www.abarani.in";
+
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
@@ -33,59 +35,68 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://abarani.in"),
+  metadataBase: new URL(siteUrl),
+
   title: "Abarani Cloth Shop — School Uniforms & Tailoring, Alipurduar",
+
   description:
-    "Alipurduar's primary school uniform supplier & institutional tailoring partner at Marwari Patty, Rishi Road. Official uniforms, articles, and Bengali ethnic wear.",
+    "Shop school uniforms, institutional uniforms, accessories, custom tailoring and Bengali ethnic wear at Abarani Cloth Shop, Marwari Patty, Rishi Road, Alipurduar.",
+
   keywords: [
     "Abarani Cloth Shop",
     "Abarani Alipurduar",
     "school uniforms Alipurduar",
+    "school dress shop Alipurduar",
+    "uniform supplier Alipurduar",
     "institutional tailoring West Bengal",
     "Marwari Patty cloth store",
     "Rishi Road uniform shop",
     "Kendriya Vidyalaya Alipurduar uniform",
     "Dooars school dress supplier",
     "Bengali dhotis Alipurduar",
+    "ethnic wear Alipurduar",
+    "custom tailoring Alipurduar",
   ],
+
   icons: {
     icon: "/logo.jpg",
     apple: "/logo.jpg",
   },
+
   authors: [{ name: "Abarani Cloth Shop" }],
   creator: "Abarani Cloth Shop",
   publisher: "Abarani Cloth Shop",
+
   formatDetection: {
     telephone: true,
     address: true,
     email: true,
   },
+
   openGraph: {
     title: "Abarani Cloth Shop (আবরনী) — School Uniforms & Tailoring | Alipurduar",
     description:
-      "Alipurduar's premier school uniform supplier. Standard partner uniform collections and bespoke tailoring at Marwari Patty, Rishi Road.",
-    url: "https://abarani.in",
+      "Discover school uniforms, institutional uniforms, accessories, custom tailoring and Bengali ethnic wear at Abarani Cloth Shop, Alipurduar.",
+    url: siteUrl,
     siteName: "Abarani Cloth Shop",
     locale: "en_IN",
     type: "website",
     images: [
       {
-        url: "https://abarani.in/logo.jpg",
+        url: `${siteUrl}/logo.jpg`,
         width: 1024,
         height: 559,
         alt: "Abarani Cloth Shop Official Brand Logo",
       },
     ],
   },
+
   twitter: {
     card: "summary_large_image",
     title: "Abarani Cloth Shop — School Uniforms & Tailoring | Alipurduar",
     description:
-      "Alipurduar's trusted uniform & institutional tailoring partner at Marwari Patty, Rishi Road.",
-    images: ["https://abarani.in/logo.jpg"],
-  },
-  alternates: {
-    canonical: "https://abarani.in",
+      "School uniforms, institutional tailoring and ethnic wear at Abarani Cloth Shop, Marwari Patty, Rishi Road, Alipurduar.",
+    images: [`${siteUrl}/logo.jpg`],
   },
 };
 
@@ -109,15 +120,21 @@ export default function RootLayout({
           }}
         />
       </head>
+
       <body className="bg-ivory text-charcoal font-sans antialiased min-h-screen flex flex-col selection:bg-gold/30 selection:text-navy">
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:px-4 focus:py-2.5 focus:rounded-full focus:bg-navy focus:text-pearl focus:border focus:border-gold focus:text-xs focus:font-poppins focus:font-semibold"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:px-4 focus:py-2.5 focus:rounded-full focus:bg-navy focus:text-pearl focus:border focus:border-gold focus:font-poppins focus:font-semibold"
         >
           Skip to main content
         </a>
+
         <Header />
-        <main id="main-content" className="flex-1 w-full">{children}</main>
+
+        <main id="main-content" className="flex-1 w-full">
+          {children}
+        </main>
+
         <Footer />
         <StickyWhatsAppBar />
       </body>
