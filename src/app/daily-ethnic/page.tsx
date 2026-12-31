@@ -1,13 +1,34 @@
-import { Metadata } from "next";
+import type { Metadata } from "next";
 import { MessageSquare, Phone, CheckCircle2, HeartHandshake } from "lucide-react";
-import { businessDetails, buildWhatsAppLink, inquiryMessages } from "@/config/seo";
+import { businessDetails, buildWhatsAppLink, inquiryMessages, siteUrl } from "@/config/seo";
+
+const title = "Dhotis & Sarees in Alipurduar | Abarani Cloth Shop";
+const description =
+  "Explore Bengali cotton dhotis, puja sets, tant sarees and ready-to-wear sarees for kids at Abarani Cloth Shop in Marwari Patty, Alipurduar.";
+const pageUrl = `${siteUrl}/daily-ethnic`;
+const image = {
+  url: `${siteUrl}/images/hero/ethnic-wear.jpg`,
+  alt: "Kurta-pajama and zari-border saree at Abarani Cloth Shop",
+};
 
 export const metadata: Metadata = {
-  title: "Ethnic Wear: Colourful Dhotis & Sarees | Abarani Cloth Shop Alipurduar",
-  description:
-    "Explore ethnic wear at Abarani Cloth Shop: colourful dhotis, kids ready-to-wear sarees, all types of sarees, and festive cotton wear at Marwari Patty, Alipurduar.",
-  alternates: {
-    canonical: "https://abarani.in/daily-ethnic",
+  title,
+  description,
+  alternates: { canonical: pageUrl },
+  openGraph: {
+    title,
+    description,
+    url: pageUrl,
+    siteName: businessDetails.name,
+    locale: "en_IN",
+    type: "website",
+    images: [image],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+    images: [image],
   },
 };
 
