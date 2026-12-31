@@ -1,35 +1,55 @@
 import type { School } from "./schools";
 
+export const siteUrl = "https://www.abarani.in";
+
 export const businessDetails = {
   name: "Abarani Cloth Shop",
   bengaliName: "আবরনী",
   legalName: "Abarani Cloth Shop",
+
   address: "Marwari Patty, FGJF+5JM, Rishi Rd, Alipurduar, West Bengal 736121",
   streetAddress: "Marwari Patty, Rishi Road",
   addressLocality: "Alipurduar",
   addressRegion: "West Bengal",
   postalCode: "736121",
   addressCountry: "IN",
+
   plusCode: "FGJF+5JM",
   googleMapsUrl: "https://share.google/5BjKqnTebwRea1bhZ",
+
   telephone: "+91-9679249424",
   displayPhone: "+91 96792 49424",
+
   secondaryTelephone: "+91-9679248494",
   displaySecondaryPhone: "+91 96792 48494",
+
   whatsappNumber: "919679248494",
   displayWhatsApp: "+91 96792 48494",
+
   email: "contact@abarani.in",
+
   openingHours: "Mo-Su 09:00-21:00",
+
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      dayOfWeek: [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday",
+      ],
       opens: "09:00",
       closes: "21:00",
     },
   ],
+
   rating: "4.8",
   reviewCount: "125",
+
   priceRange: "₹₹",
   currenciesAccepted: "INR",
   paymentAccepted: "Cash, UPI",
@@ -39,13 +59,29 @@ export const seoKeywords = {
   primary: [
     "Abarani Cloth Shop",
     "Abarani Alipurduar",
+    "Abarani Cloth Shop Alipurduar",
     "school uniforms Alipurduar",
+    "school dress shop Alipurduar",
+    "school uniform manufacturer Alipurduar",
+    "school uniform supplier Alipurduar",
+    "uniform shop Alipurduar",
+    "institutional uniforms West Bengal",
     "institutional tailoring West Bengal",
+    "custom tailoring Alipurduar",
     "Marwari Patty cloth store",
     "Rishi Road uniform shop",
     "Dooars school dress supplier",
+    "school uniform accessories Alipurduar",
+    "school blazers Alipurduar",
+    "school sweaters Alipurduar",
+    "school belts and ties Alipurduar",
     "Bengali dhotis Alipurduar",
+    "traditional Bengali clothing",
+    "ethnic wear Alipurduar",
+    "daily wear Alipurduar",
+    "clothing store Alipurduar",
   ],
+
   catchments: [
     "Alipurduar Junction",
     "Court More",
@@ -64,52 +100,57 @@ export const seoKeywords = {
   ],
 };
 
-/**
- * Builds a sanitized, URI-encoded WhatsApp deep-link.
- */
 export function buildWhatsAppLink(message: string): string {
   const cleanPhone = businessDetails.whatsappNumber.replace(/[^\d]/g, "");
+
   return `https://wa.me/${cleanPhone}?text=${encodeURIComponent(message)}`;
 }
 
-/**
- * Pre-formatted WhatsApp inquiry messages.
- */
 export const inquiryMessages = {
   schoolUniform: (schoolName: string, item?: string) =>
     item
       ? `Hi Abarani, I would like to enquire about uniforms and apparel for ${schoolName}, specifically "${item}".`
       : `Hi Abarani, I would like to enquire about uniforms and institutional wear for ${schoolName}.`,
+
   bespokeTailoring: (schoolName?: string) =>
     schoolName
       ? `Hi Abarani, I would like to enquire about bespoke tailoring services for ${schoolName} uniform.`
       : `Hi Abarani, I would like to enquire about bespoke tailoring and made-to-measure institutional wear.`,
+
   accessories: (item: string) =>
     `Hi Abarani, I would like to enquire about institutional accessories: "${item}".`,
+
   dailyEthnic: (item: string) =>
     `Hi Abarani, I am interested in your traditional Bengali wear collection: "${item}".`,
+
   general: () =>
     `Hi Abarani, I would like to check product availability and store timings at Marwari Patty, Alipurduar.`,
 };
 
-/**
- * Generates LocalBusiness JSON-LD schema for Google Search indexing.
- */
 export function generateLocalBusinessSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "ClothingStore",
-    "@id": "https://abarani.in/#store",
+    "@id": `${siteUrl}/#store`,
+
     name: businessDetails.name,
     alternateName: businessDetails.bengaliName,
+    legalName: businessDetails.legalName,
+
     description:
-      "Abarani Cloth Shop is Alipurduar's primary school uniform manufacturer and institutional tailoring partner for 125+ schools and institutions across Dooars, West Bengal.",
-    url: "https://abarani.in",
-    image: "https://abarani.in/logo.jpg",
+      "Abarani Cloth Shop in Alipurduar, West Bengal, specialises in school uniforms, institutional uniforms, custom tailoring, school accessories, daily wear and traditional Bengali ethnic wear. Located at Marwari Patty, Rishi Road, Alipurduar.",
+
+    url: `${siteUrl}/`,
+    image: `${siteUrl}/logo.jpg`,
+    logo: `${siteUrl}/logo.jpg`,
+
     telephone: businessDetails.telephone,
+    email: businessDetails.email,
+
     priceRange: businessDetails.priceRange,
     currenciesAccepted: businessDetails.currenciesAccepted,
     paymentAccepted: businessDetails.paymentAccepted,
+
     address: {
       "@type": "PostalAddress",
       streetAddress: businessDetails.streetAddress,
@@ -118,24 +159,38 @@ export function generateLocalBusinessSchema() {
       postalCode: businessDetails.postalCode,
       addressCountry: businessDetails.addressCountry,
     },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: "26.4919",
-      longitude: "89.5271",
-    },
-    openingHoursSpecification: businessDetails.openingHoursSpecification,
+
+    openingHoursSpecification:
+      businessDetails.openingHoursSpecification,
+
     hasMap: businessDetails.googleMapsUrl,
-    founder: {
-      "@type": "Person",
-      name: "Abarani Heritage Tailors",
-    },
+
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        telephone: businessDetails.telephone,
+        contactType: "customer service",
+        areaServed: "IN",
+      },
+      {
+        "@type": "ContactPoint",
+        telephone: businessDetails.secondaryTelephone,
+        contactType: "sales",
+        areaServed: "IN",
+      },
+    ],
+
     areaServed: [
+      {
+        "@type": "City",
+        name: "Alipurduar",
+      },
       {
         "@type": "AdministrativeArea",
         name: "Alipurduar District",
       },
       {
-        "@type": "AdministrativeArea",
+        "@type": "Place",
         name: "Dooars Region",
       },
       {
@@ -146,29 +201,30 @@ export function generateLocalBusinessSchema() {
   };
 }
 
-/**
- * Generates Product/Collection JSON-LD schema for an individual school.
- */
 export function generateSchoolPageSchema(school: School) {
   return {
     "@context": "https://schema.org",
-    "@type": "Product",
-    name: `${school.name} Official School Uniforms`,
-    description: `Official school uniform garments, sweaters, blazers, belts, ties, and badges for ${school.name} (${school.catchment}, Alipurduar). Handled by Abarani Cloth Shop with 'Always In Stock' availability and bespoke tailoring.`,
-    brand: {
-      "@type": "Brand",
+    "@type": "CollectionPage",
+
+    name: `${school.name} School Uniforms | Abarani Cloth Shop`,
+
+    description:
+      `Explore school uniforms, sweaters, blazers, belts, ties and accessories for ${school.name}, ${school.catchment}, at Abarani Cloth Shop, Alipurduar.`,
+
+    isPartOf: {
+      "@type": "WebSite",
+      "@id": `${siteUrl}/#website`,
       name: businessDetails.name,
+      url: `${siteUrl}/`,
     },
-    offers: {
-      "@type": "Offer",
-      priceCurrency: "INR",
-      price: "0",
-      priceValidUntil: "2027-12-31",
-      availability: "https://schema.org/InStock",
-      seller: {
-        "@type": "ClothingStore",
-        name: businessDetails.name,
-      },
+
+    publisher: {
+      "@type": "ClothingStore",
+      "@id": `${siteUrl}/#store`,
+      name: businessDetails.name,
+      url: `${siteUrl}/`,
     },
+
+    inLanguage: "en-IN",
   };
 }
