@@ -59,7 +59,7 @@ export default function ContactPage() {
           </h1>
 
           <p className="font-sans text-sm sm:text-base text-white/85 max-w-2xl mx-auto leading-relaxed">
-            Conveniently situated in the traditional textile commercial quarter of Alipurduar at Marwari Patty, Rishi Road. Our full inventory and master tailor fitting room are open 7 days a week.
+            Conveniently situated in the traditional textile commercial quarter of Alipurduar at Marwari Patty, Rishi Road. Open Monday to Sunday (except Tuesday) from 9:30 AM to 9:30 PM.
           </p>
         </div>
       </section>
@@ -106,10 +106,10 @@ export default function ContactPage() {
                           Operating Hours
                         </h3>
                         <p className="text-sm text-charcoal font-sans mt-1">
-                          <strong>Monday – Sunday:</strong> 9:00 AM – 9:00 PM
+                          <strong>Monday – Sunday (except Tuesday):</strong> 9:30 AM – 9:30 PM
                         </p>
-                        <p className="text-xs text-emerald-700 font-poppins font-medium mt-1">
-                          Open all 7 days during school admission season
+                        <p className="text-xs text-amber-800 font-poppins font-medium mt-1">
+                          Closed on Tuesday
                         </p>
                       </div>
                     </div>

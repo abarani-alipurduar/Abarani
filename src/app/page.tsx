@@ -236,7 +236,7 @@ export default function HomePage() {
                 </p>
                 <p className="flex items-center gap-2">
                   <Clock className="w-4 h-4 text-gold flex-shrink-0" />
-                  <span>Monday – Sunday: 9:00 AM – 9:00 PM</span>
+                  <span>Monday – Sunday (except Tuesday): 9:30 AM – 9:30 PM</span>
                 </p>
               </div>
 

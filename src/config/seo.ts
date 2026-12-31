@@ -28,22 +28,21 @@ export const businessDetails = {
 
   email: "contact@abarani.in",
 
-  openingHours: "Mo-Su 09:00-21:00",
+  openingHours: "Mo,We-Su 09:30-21:30",
 
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: [
         "Monday",
-        "Tuesday",
         "Wednesday",
         "Thursday",
         "Friday",
         "Saturday",
         "Sunday",
       ],
-      opens: "09:00",
-      closes: "21:00",
+      opens: "09:30",
+      closes: "21:30",
     },
   ],
 
