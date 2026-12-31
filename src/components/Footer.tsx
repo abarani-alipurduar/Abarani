@@ -42,7 +42,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-2.5">
                 <Clock className="w-4 h-4 text-gold flex-shrink-0" />
-                <span>Open All 7 Days: 9:00 AM – 9:00 PM</span>
+                <span>Mon – Sun (Closed Tue): 9:30 AM – 9:30 PM</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <Phone className="w-4 h-4 text-gold flex-shrink-0 mt-3" />
