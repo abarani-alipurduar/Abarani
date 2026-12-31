@@ -1,4 +1,4 @@
-import { Metadata } from "next";
+import type { Metadata } from "next";
 import { 
   MapPin, 
   Phone, 
@@ -11,14 +11,35 @@ import {
   CheckCircle2,
   Scissors
 } from "lucide-react";
-import { businessDetails, buildWhatsAppLink, inquiryMessages } from "@/config/seo";
+import { businessDetails, buildWhatsAppLink, inquiryMessages, siteUrl } from "@/config/seo";
+
+const title = "Contact Abarani Cloth Shop | Alipurduar Store & Directions";
+const description =
+  "Visit Abarani Cloth Shop at Marwari Patty, Rishi Road, Alipurduar, daily from 9 am to 9 pm. Get directions, call us or ask about uniforms on WhatsApp.";
+const pageUrl = `${siteUrl}/contact`;
+const image = {
+  url: `${siteUrl}/logo.jpg`,
+  alt: businessDetails.name,
+};
 
 export const metadata: Metadata = {
-  title: "Contact & Store Location | Abarani Cloth Shop Alipurduar",
-  description:
-    "Store address, live Google Map, operating hours, and direct contact for Abarani Cloth Shop. Located at Marwari Patty, FGJF+5JM, Rishi Road, Alipurduar, West Bengal 736121.",
-  alternates: {
-    canonical: "https://abarani.in/contact",
+  title,
+  description,
+  alternates: { canonical: pageUrl },
+  openGraph: {
+    title,
+    description,
+    url: pageUrl,
+    siteName: businessDetails.name,
+    locale: "en_IN",
+    type: "website",
+    images: [image],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+    images: [image],
   },
 };
 
