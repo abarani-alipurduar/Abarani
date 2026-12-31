@@ -7,15 +7,13 @@ import {
   ExternalLink, 
   Compass, 
   Sparkles,
-  Building,
-  CheckCircle2,
-  Scissors
+  Building
 } from "lucide-react";
 import { businessDetails, buildWhatsAppLink, inquiryMessages, siteUrl } from "@/config/seo";
 
 const title = "Contact Abarani Cloth Shop | Alipurduar Store & Directions";
 const description =
-  "Visit Abarani Cloth Shop at Marwari Patty, Rishi Road, Alipurduar, daily from 9 am to 9 pm. Get directions, call us or ask about uniforms on WhatsApp.";
+  "Visit Abarani Cloth Shop at Marwari Patty, Rishi Road, Alipurduar, open Monday to Sunday (except Tuesday) from 9:30 am to 9:30 pm. Get directions, call us or ask about uniforms on WhatsApp.";
 const pageUrl = `${siteUrl}/contact`;
 const image = {
   url: `${siteUrl}/logo.jpg`,
@@ -243,101 +241,47 @@ export default function ContactPage() {
             </div>
           </div>
 
-          {/* Row 2 (Pushed Down): How to Reach Us (Left) + Fitting Room Guarantee (Right) */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
-            {/* Direction Guide from Catchments */}
-            <div className="lg:col-span-7">
-              <div className="bg-white rounded-3xl border-[1.5px] border-navy/18 p-8 shadow-[0_2px_8px_rgba(10,25,47,0.04)] space-y-6 h-full">
-                <div className="flex items-center gap-3 border-b border-navy/10 pb-3">
-                  <Compass className="w-6 h-6 text-gold" />
-                  <h2 className="font-serif text-2xl font-bold text-navy">
-                    How to Reach Us
-                  </h2>
-                </div>
-
-                <div className="space-y-4 font-sans text-sm text-charcoal">
-                  {/* Route 1 */}
-                  <div className="p-4 rounded-2xl bg-[#F2EEE7] border border-navy/12 space-y-1">
-                    <h3 className="font-serif font-bold text-navy flex items-center gap-2">
-                      <Building className="w-4 h-4 text-gold" />
-                      <span>From Alipurduar Junction (APD Jn) Railway Station</span>
-                    </h3>
-                    <p className="text-xs text-charcoal leading-relaxed">
-                      Head south along Buxa Feeder Road toward Court More. Turn onto Rishi Road toward Marwari Patty market. Approximate travel time: 8–10 minutes via auto or e-rickshaw (Toto).
-                    </p>
-                  </div>
-
-                  {/* Route 2 */}
-                  <div className="p-4 rounded-2xl bg-[#F2EEE7] border border-navy/12 space-y-1">
-                    <h3 className="font-serif font-bold text-navy flex items-center gap-2">
-                      <Building className="w-4 h-4 text-gold" />
-                      <span>From Court More &amp; Newtown</span>
-                    </h3>
-                    <p className="text-xs text-charcoal leading-relaxed">
-                      Direct 3-minute transit south down Rishi Road into the Marwari Patty retail lane. Easily accessible on foot, bicycle, or Toto from central administrative complexes.
-                    </p>
-                  </div>
-
-                  {/* Route 3 */}
-                  <div className="p-4 rounded-2xl bg-[#F2EEE7] border border-navy/12 space-y-1">
-                    <h3 className="font-serif font-bold text-navy flex items-center gap-2">
-                      <Building className="w-4 h-4 text-gold" />
-                      <span>From Falakata, Samuktala &amp; Dooars Rural Hubs</span>
-                    </h3>
-                    <p className="text-xs text-charcoal leading-relaxed">
-                      Take district buses or private transport arriving at Alipurduar Central Bus Terminus / Chowpathy. Board any local Toto directly to Marwari Patty Abarani Cloth Shop.
-                    </p>
-                  </div>
-                </div>
-              </div>
+          {/* Row 2 (Pushed Down): How to Reach Us */}
+          <div className="bg-white rounded-3xl border-[1.5px] border-navy/18 p-8 shadow-[0_2px_8px_rgba(10,25,47,0.04)] space-y-6">
+            <div className="flex items-center gap-3 border-b border-navy/10 pb-3">
+              <Compass className="w-6 h-6 text-gold" />
+              <h2 className="font-serif text-2xl font-bold text-navy">
+                How to Reach Us
+              </h2>
             </div>
 
-            {/* In-Store Fitting Room & Immediate Trial Card */}
-            <div className="lg:col-span-5">
-              <div className="bg-white rounded-3xl border-[1.5px] border-navy/18 p-8 shadow-[0_2px_8px_rgba(10,25,47,0.04)] space-y-6 h-full flex flex-col justify-between">
-                <div className="space-y-4">
-                  <div className="flex items-center gap-3 border-b border-navy/10 pb-3">
-                    <Scissors className="w-6 h-6 text-gold" />
-                    <h2 className="font-serif text-2xl font-bold text-navy">
-                      In-Store Fitting Room
-                    </h2>
-                  </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 font-sans text-sm text-charcoal">
+              {/* Route 1 */}
+              <div className="p-4 rounded-2xl bg-[#F2EEE7] border border-navy/12 space-y-1.5">
+                <h3 className="font-serif font-bold text-navy flex items-start gap-2">
+                  <Building className="w-4 h-4 text-gold flex-shrink-0 mt-0.5" />
+                  <span>From Alipurduar Junction (APD Jn) Railway Station</span>
+                </h3>
+                <p className="text-xs text-charcoal leading-relaxed">
+                  Head south along Buxa Feeder Road toward Court More. Turn onto Rishi Road toward Marwari Patty market. Approximate travel time: 8–10 minutes via auto or e-rickshaw (Toto).
+                </p>
+              </div>
 
-                  <p className="text-xs text-charcoal font-sans leading-relaxed">
-                    Students can try on complete uniforms in private fitting rooms with our experienced tailors on hand for immediate adjustments.
-                  </p>
+              {/* Route 2 */}
+              <div className="p-4 rounded-2xl bg-[#F2EEE7] border border-navy/12 space-y-1.5">
+                <h3 className="font-serif font-bold text-navy flex items-start gap-2">
+                  <Building className="w-4 h-4 text-gold flex-shrink-0 mt-0.5" />
+                  <span>From Court More &amp; Newtown</span>
+                </h3>
+                <p className="text-xs text-charcoal leading-relaxed">
+                  Direct 3-minute transit south down Rishi Road into the Marwari Patty retail lane. Easily accessible on foot, bicycle, or Toto from central administrative complexes.
+                </p>
+              </div>
 
-                  <ul className="space-y-3 text-xs font-sans text-charcoal pt-2">
-                    <li className="flex items-center gap-2.5">
-                      <CheckCircle2 className="w-4 h-4 text-emerald-700 flex-shrink-0" />
-                      <span>Separate private fitting rooms for boys and girls</span>
-                    </li>
-                    <li className="flex items-center gap-2.5">
-                      <CheckCircle2 className="w-4 h-4 text-emerald-700 flex-shrink-0" />
-                      <span>Instant waistband, hem, and sleeve adjustments</span>
-                    </li>
-                    <li className="flex items-center gap-2.5">
-                      <CheckCircle2 className="w-4 h-4 text-emerald-700 flex-shrink-0" />
-                      <span>UPI, NetBanking, and Cash accepted</span>
-                    </li>
-                    <li className="flex items-center gap-2.5">
-                      <CheckCircle2 className="w-4 h-4 text-emerald-700 flex-shrink-0" />
-                      <span>Immediate exchange if sizing requires adjustment</span>
-                    </li>
-                  </ul>
-                </div>
-
-                <div className="pt-6 border-t border-navy/10">
-                  <a
-                    href={buildWhatsAppLink(inquiryMessages.bespokeTailoring())}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-pill btn-pill-navy w-full text-center text-xs"
-                  >
-                    <MessageSquare className="w-3.5 h-3.5 text-gold" />
-                    <span>Ask Master Tailor on WhatsApp</span>
-                  </a>
-                </div>
+              {/* Route 3 */}
+              <div className="p-4 rounded-2xl bg-[#F2EEE7] border border-navy/12 space-y-1.5">
+                <h3 className="font-serif font-bold text-navy flex items-start gap-2">
+                  <Building className="w-4 h-4 text-gold flex-shrink-0 mt-0.5" />
+                  <span>From Falakata, Samuktala &amp; Dooars Rural Hubs</span>
+                </h3>
+                <p className="text-xs text-charcoal leading-relaxed">
+                  Take district buses or private transport arriving at Alipurduar Central Bus Terminus / Chowpathy. Board any local Toto directly to Marwari Patty Abarani Cloth Shop.
+                </p>
               </div>
             </div>
           </div>
