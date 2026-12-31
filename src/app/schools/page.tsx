@@ -1,13 +1,41 @@
-import { Metadata } from "next";
+import type { Metadata } from "next";
 import SchoolSearch from "@/components/SchoolSearch";
 import UniformArticles from "@/components/UniformArticles";
 
+const siteUrl = "https://www.abarani.in";
+
 export const metadata: Metadata = {
-  title: "Partner Schools & Institutions | Abarani Cloth Shop",
+  title: "School Uniforms in Alipurduar | Abarani Cloth Shop",
+
   description:
-    "Browse featured partner schools, colleges, healthcare, and hospitality institutions, or search our complete Alipurduar and Dooars uniform record at Abarani Cloth Shop.",
+    "Find school uniforms, dresses, blazers, sweaters, ties and accessories for 125+ schools and institutions across Alipurduar and the Dooars, North Bengal.",
+
   alternates: {
-    canonical: "https://abarani.in/schools",
+    canonical: "/schools",
+  },
+
+  openGraph: {
+    title: "School Uniforms in Alipurduar | Abarani Cloth Shop",
+    description:
+      "Search our directory of schools and institutions across Alipurduar and the Dooars for uniforms, accessories and custom tailoring.",
+    url: `${siteUrl}/schools`,
+    siteName: "Abarani Cloth Shop",
+    locale: "en_IN",
+    type: "website",
+    images: [
+      {
+        url: `${siteUrl}/images/hero/school-uniforms.jpg`,
+        alt: "School uniforms at Abarani Cloth Shop, Alipurduar",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "School Uniforms in Alipurduar | Abarani Cloth Shop",
+    description:
+      "Explore school uniforms and institutional apparel for schools across Alipurduar and the Dooars.",
+    images: [`${siteUrl}/images/hero/school-uniforms.jpg`],
   },
 };
 
@@ -33,10 +61,11 @@ export default function SchoolsDirectoryPage() {
           <h2 className="sr-only">
             Featured Institutions and School Initials Search
           </h2>
+
           {/* Institutional Search & Featured List */}
           <SchoolSearch />
 
-          {/* Uniform Articles & Accessories (directly under featured schools) */}
+          {/* Uniform Articles & Accessories */}
           <div className="mt-10 -mx-4 sm:-mx-6 lg:-mx-8">
             <UniformArticles />
           </div>
